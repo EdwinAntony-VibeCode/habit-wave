@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Habit Wave helps you build consistency with habit tracking, streaks, XP, quests, achievements and progress insights. Download the Android app.">
+  <meta name="keywords" content="Habit Wave, habit tracker, habit tracking app, daily habits, streak tracker, productivity app, habit builder">
+  <meta property="og:title" content="Habit Wave — Build Habits. Build Momentum.">
+  <meta property="og:description" content="Track your habits, protect your streaks and see your progress with Habit Wave.">
+  <meta property="og:type" content="website">
+  <title>Habit Wave — Build Habits. Build Momentum.</title>
+  <!-- AdSense: replace ca-pub-XXXXXXXXXXXXXXXX with your approved publisher ID before publishing.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+  <style>
+    :root{--bg:#090909;--panel:#151517;--panel2:#1d1d20;--line:#303034;--gold:#e7b82e;--gold2:#f4d36d;--muted:#a4a4aa;--white:#f7f7f4;--green:#14c99a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:transparent}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.12em}.mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#f5d56d,#b47c09);display:grid;place-items:center;color:#15110a;font-size:22px;box-shadow:0 0 28px #e7b82e35}
+    .navlinks{display:flex;gap:25px;color:#c6c6c9;font-size:14px}.navlinks a:hover{color:var(--gold2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:13px;font-weight:750;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn-primary{background:linear-gradient(135deg,#f3d36e,#d5a51d);color:#17130a;box-shadow:0 8px 30px #d5a51d20}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .btn-secondary{border-color:#ffffff28;background:#ffffff08;color:#fff}.btn-secondary:hover{border-color:var(--gold);background:#e7b82e12}
+    .hero{padding:86px 0 68px;display:grid;grid-template-columns:1.04fr .96fr;gap:54px;align-items:center}
+    .eyebrow{color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:17px 0 22px;max-width:700px}
+    h1 span{color:var(--gold)}.lead{font-size:18px;color:#b7b7bd;max-width:570px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 15px}.fine{font-size:12px;color:#85858c}
+    .hero-art{position:relative;min-height:450px;display:grid;place-items:center}.glow{position:absolute;width:360px;height:360px;border-radius:50%;background:#e7b82e18;filter:blur(70px)}
+    .phone{position:relative;width:min(270px,72vw);padding:10px;border:1px solid #77766c;border-radius:34px;background:#111;box-shadow:0 35px 90px #000,0 0 60px #e7b82e12;transform:rotate(3deg)}
+    .phone img{display:block;width:100%;height:420px;object-fit:cover;object-position:top;border-radius:25px}
+    .float{position:absolute;background:#1b1b1e;border:1px solid #ffffff20;border-radius:15px;padding:12px 16px;box-shadow:0 15px 40px #0008;font-size:13px}.float strong{color:var(--gold2);display:block;font-size:17px}.f1{left:0;top:80px}.f2{right:0;bottom:65px}
+    .trust{display:flex;gap:25px;flex-wrap:wrap;color:#9b9ba1;font-size:13px;margin-top:27px}.trust span:before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
+    section{padding:68px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 35px}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:10px 0}.section-head p{color:var(--muted)}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature,.stat-card{background:linear-gradient(145deg,#1a1a1d,#121214);border:1px solid var(--line);border-radius:20px;padding:23px}
+    .feature .ico{font-size:25px}.feature h3{margin:13px 0 5px}.feature p{margin:0;color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.shot{padding:7px;background:#171719;border:1px solid #ffffff1a;border-radius:17px;overflow:hidden}.shot img{width:100%;height:330px;object-fit:cover;object-position:top;border-radius:11px;display:block;transition:.25s}.shot:hover img{transform:scale(1.025)}
+    .download{background:radial-gradient(ellipse at 50% 0,#6b51151f,transparent 65%),#111113;border:1px solid #6d571e66;border-radius:28px;padding:48px 28px;text-align:center}
+    .download h2{font-size:clamp(30px,4vw,46px);margin:8px 0}.download p{color:var(--muted);max-width:580px;margin:0 auto 24px}
+    .ad-slot{min-height:90px;border:1px dashed #ffffff20;border-radius:12px;display:grid;place-items:center;color:#66666d;font-size:11px;letter-spacing:.15em;margin:25px auto}
+    .faq{max-width:780px;margin:auto}.faq details{background:#151517;border:1px solid var(--line);border-radius:13px;padding:17px 19px;margin:10px 0}.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--muted);margin-bottom:0}
+    footer{border-top:1px solid #ffffff16;padding:28px 0;color:#8f8f96;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footlinks{display:flex;gap:18px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px;gap:12px}.hero-art{min-height:410px}.navlinks{display:none}.feature-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.shot img{height:390px}.f1{left:2%}.f2{right:2%}}
+    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.nav{height:66px}.brand{font-size:13px}.hero{padding-top:43px}.lead{font-size:16px}.actions{display:grid}.btn{width:100%}.hero-art{min-height:370px}.phone img{height:370px}.feature-grid{grid-template-columns:1fr}.gallery{gap:9px}.shot{padding:5px}.shot img{height:300px}section{padding:50px 0}.download{padding:35px 18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#" aria-label="Habit Wave home"><span class="mark" aria-hidden="true">✦</span><span>HABIT WAVE</span></a>
+  <nav class="navlinks" aria-label="Main navigation"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
+  <a class="btn btn-secondary" href="#download">Get the app <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Your progress, in motion</div>
+      <h1>Small habits.<br><span>Big momentum.</span></h1>
+      <p class="lead">Make consistency feel rewarding. Track your routines, build streaks, complete quests and watch your progress grow with Habit Wave.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="downloads/habit-wave.apk" download>↓ Download APK</a>
+        <a class="btn btn-secondary" href="https://apkpure.net/ed-habit-wave/com.habitwave.habit" target="_blank" rel="noopener">Get it on APKPure ↗</a>
+      </div>
+      <div class="fine">Android app · APK download · APKPure option available</div>
+      <div class="trust"><span>Track daily habits</span><span>See streaks & insights</span><span>Earn XP & rewards</span></div>
+    </div>
+    <div class="hero-art" aria-label="Habit Wave app preview">
+      <div class="glow"></div><div class="phone"><img src="assets/screen-01.jpg" alt="Habit Wave statistics and progress screen"></div>
+      <div class="float f1"><strong>LEVEL UP</strong>Every completed habit counts</div>
+      <div class="float f2"><strong>🔥 Streaks</strong>Keep your momentum going</div>
+    </div>
+  </div>
+  <div class="wrap"><div class="ad-slot" aria-label="Advertisement placement">ADVERTISEMENT</div></div>
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Built for consistency</div><h2>Turn everyday actions into progress.</h2><p>Habit Wave combines practical tracking with rewarding progress feedback to help make routines easier to follow.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="ico">🔥</div><h3>Streak tracking</h3><p>Follow your current and best streaks to see the momentum behind your routines.</p></article>
+        <article class="feature"><div class="ico">⚡</div><h3>XP & levels</h3><p>Earn experience as you log habits and move through your progress levels.</p></article>
+        <article class="feature"><div class="ico">🎯</div><h3>Quests & rewards</h3><p>Work toward daily challenges, claim rewards and keep your goals visible.</p></article>
+        <article class="feature"><div class="ico">🎨</div><h3>Colour capsules</h3><p>Give habits their own colour with a broad selection of vibrant capsule themes.</p></article>
+        <article class="feature"><div class="ico">📈</div><h3>Progress insights</h3><p>Review logs, completion rates, trends and habit performance over time.</p></article>
+        <article class="feature"><div class="ico">🏆</div><h3>Achievements</h3><p>Celebrate milestones and recognise the effort behind your consistency.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="screenshots">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Inside Habit Wave</div><h2>A closer look at your habit journey.</h2><p>Explore real screens from the app, including habit creation, colour choices, quests and analytics.</p></div>
+      <div class="gallery">
+        <a class="shot" href="assets/screen-01.jpg" target="_blank"><img loading="lazy" src="assets/screen-01.jpg" alt="Statistics and progress overview"></a>
+        <a class="shot" href="assets/screen-02.jpg" target="_blank"><img loading="lazy" src="assets/screen-02.jpg" alt="Choose a habit colour"></a>
+        <a class="shot" href="assets/screen-03.jpg" target="_blank"><img loading="lazy" src="assets/screen-03.jpg" alt="Create a new habit"></a>
+        <a class="shot" href="assets/screen-04.jpg" target="_blank"><img loading="lazy" src="assets/screen-04.jpg" alt="Weekly habit report"></a>
+        <a class="shot" href="assets/screen-05.jpg" target="_blank"><img loading="lazy" src="assets/screen-05.jpg" alt="Quests and rewards"></a>
+        <a class="shot" href="assets/screen-06.jpg" target="_blank"><img loading="lazy" src="assets/screen-06.jpg" alt="Weekly boss and daily quests"></a>
+        <a class="shot" href="assets/screen-07.jpg" target="_blank"><img loading="lazy" src="assets/screen-07.jpg" alt="Earned badges"></a>
+        <a class="shot" href="assets/screen-08.jpg" target="_blank"><img loading="lazy" src="assets/screen-08.jpg" alt="Active streak multipliers"></a>
+        <a class="shot" href="assets/screen-09.jpg" target="_blank"><img loading="lazy" src="assets/screen-09.jpg" alt="Habit analytics"></a>
+        <a class="shot" href="assets/screen-10.jpg" target="_blank"><img loading="lazy" src="assets/screen-10.jpg" alt="Habit streak and waveform"></a>
+      </div>
+    </div>
+  </section>
+  <section id="download">
+    <div class="wrap download">
+      <div class="eyebrow">Start your next wave</div>
+      <h2>Make consistency your superpower.</h2>
+      <p>Choose your preferred download method and start building routines one completed habit at a time.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-primary" href="downloads/habit-wave.apk" download>↓ Direct APK download</a>
+        <a class="btn btn-secondary" href="https://apkpure.net/ed-habit-wave/com.habitwave.habit" target="_blank" rel="noopener">Download via APKPure ↗</a>
+      </div>
+      <div class="fine">Only install Android apps from sources you trust. Review Android's installation prompt before proceeding.</div>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" aria-label="Advertisement placement">ADVERTISEMENT</div></div>
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Need to know</div><h2>Frequently asked questions</h2></div>
+      <div class="faq">
+        <details><summary>What is Habit Wave?</summary><p>Habit Wave is a habit-tracking app with streaks, progress insights, XP, quests, achievements and colour customisation.</p></details>
+        <details><summary>How can I download Habit Wave?</summary><p>Use the direct APK button on this website or visit the Habit Wave listing on APKPure.</p></details>
+        <details><summary>Why are there two download options?</summary><p>The direct APK option is provided by this website. APKPure opens the app's external listing.</p></details>
+        <details><summary>Is Habit Wave available for iPhone?</summary><p>This page currently provides an Android APK. iOS availability is not confirmed.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> Habit Wave. Made with care by Edwin Antony · Ed-ThinkLab.</div><div class="footlinks"><a href="privacy.html">Privacy Policy</a><a href="mailto:YOUR-CONTACT-EMAIL@example.com">Contact</a></div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
